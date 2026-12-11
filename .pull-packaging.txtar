@@ -1,0 +1,14 @@
+-- config.json --
+{
+  "license": "GPL-3.0-only",
+  "targets": {
+    "cask": {},
+    "arch": {},
+    "nix": {},
+    "ebuild-binary": {
+      "category": "net-misc"
+    }
+  }
+}
+-- adoption-blockers.txt --
+Separate abcjustinrss and abcjustinrss-cgi build/archive IDs from GoReleaser. Do not select CGI as ordinary CLI or collapse duplicate architecture archives; verify docs, native installs and deployment-specific CGI target separately. Wire release hook.
